@@ -69,14 +69,14 @@ I'm Hao Liu - AKA [Herman@liuhao][website]. I'm a Husband, Father, Developer, an
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [openai/math](https://github.com/openai/math)<br>
-2. ⭐ Starred [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp)<br>
-3. ⭐ Starred [zortos293/Lichii](https://github.com/zortos293/Lichii)<br>
-4. ⭐ Starred [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)<br>
-5. ⭐ Starred [wallechfox/offline-pdf-tools](https://github.com/wallechfox/offline-pdf-tools)<br>
+1. ⭐ Starred [GordenSun/marble-drop-mv](https://github.com/GordenSun/marble-drop-mv)<br>
+2. ⭐ Starred [openai/math](https://github.com/openai/math)<br>
+3. ⭐ Starred [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp)<br>
+4. ⭐ Starred [zortos293/Lichii](https://github.com/zortos293/Lichii)<br>
+5. ⭐ Starred [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 2nd, 2026, 8:00:30 AM
+Last Updated: Thursday, December 3rd, 2026, 10:07:19 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
