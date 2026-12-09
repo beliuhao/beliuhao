@@ -69,14 +69,14 @@ I'm Hao Liu - AKA [Herman@liuhao][website]. I'm a Husband, Father, Developer, an
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>
-2. ⭐ Starred [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)<br>
-3. ⭐ Starred [GordenSun/marble-drop-mv](https://github.com/GordenSun/marble-drop-mv)<br>
-4. ⭐ Starred [openai/math](https://github.com/openai/math)<br>
-5. ⭐ Starred [Revivedx/SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp)<br>
+1. ⭐ Starred [GS-ZeroHook/ZeroHook](https://github.com/GS-ZeroHook/ZeroHook)<br>
+2. ⭐ Starred [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>
+3. ⭐ Starred [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot)<br>
+4. ⭐ Starred [GordenSun/marble-drop-mv](https://github.com/GordenSun/marble-drop-mv)<br>
+5. ⭐ Starred [openai/math](https://github.com/openai/math)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 9th, 2026, 4:51:20 AM
+Last Updated: Wednesday, December 9th, 2026, 6:37:03 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
