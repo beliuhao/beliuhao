@@ -69,14 +69,14 @@ I'm Hao Liu - AKA [Herman@liuhao][website]. I'm a Husband, Father, Developer, an
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [Chunyu33/light-c](https://github.com/Chunyu33/light-c)<br>
-2. ⭐ Starred [Tichau/FileConverter](https://github.com/Tichau/FileConverter)<br>
-3. ⭐ Starred [JimLiu/taohuayuan](https://github.com/JimLiu/taohuayuan)<br>
-4. ⭐ Starred [GS-ZeroHook/ZeroHook](https://github.com/GS-ZeroHook/ZeroHook)<br>
-5. ⭐ Starred [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br>
+1. ⭐ Starred [NickeManarin/ScreenToGif](https://github.com/NickeManarin/ScreenToGif)<br>
+2. ⭐ Starred [Chunyu33/light-c](https://github.com/Chunyu33/light-c)<br>
+3. ⭐ Starred [Tichau/FileConverter](https://github.com/Tichau/FileConverter)<br>
+4. ⭐ Starred [JimLiu/taohuayuan](https://github.com/JimLiu/taohuayuan)<br>
+5. ⭐ Starred [GS-ZeroHook/ZeroHook](https://github.com/GS-ZeroHook/ZeroHook)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 23rd, 2026, 1:15:17 AM
+Last Updated: Wednesday, December 23rd, 2026, 7:17:30 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 </details>
